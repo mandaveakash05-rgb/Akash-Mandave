@@ -1,0 +1,39 @@
+/* src/styles/variables.css */
+/* Theme color variables – dark (default) and light */
+:root {
+  /* Light theme */
+  --bg: #f5f7fa;
+  --bg-gradient: radial-gradient(circle at 15% 15%, rgba(0, 144, 166, 0.12), transparent 45%),
+    radial-gradient(circle at 85% 20%, rgba(124, 58, 237, 0.12), transparent 45%);
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: rgba(255, 255, 255, 0.94);
+  --surface-card: rgba(15, 23, 42, 0.04);
+  --border-subtle: rgba(15, 23, 42, 0.12);
+  --accent: #0090a6;
+  --accent-violet: #7c3aed;
+  --code-accent: #6d28d9;
+  --btn-primary-text: #ffffff;
+  --text-primary: #141824;
+  --text-muted: #4b5563;
+  --glow: 0 0 10px 1.5px rgba(0, 144, 166, 0.35);
+  --glow-violet: 0 0 14px 2px rgba(124, 58, 237, 0.3);
+}
+
+[data-theme="dark"] {
+  --bg: #060919;
+  --bg-gradient: radial-gradient(circle at 18% 20%, rgba(0, 229, 255, 0.14), transparent 42%),
+    radial-gradient(circle at 82% 18%, rgba(139, 92, 246, 0.18), transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(0, 230, 169, 0.08), transparent 50%);
+  --surface: rgba(13, 19, 43, 0.68);
+  --surface-strong: rgba(16, 24, 54, 0.92);
+  --surface-card: rgba(255, 255, 255, 0.03);
+  --border-subtle: rgba(0, 229, 255, 0.18);
+  --accent: #00e5ff;
+  --accent-violet: #8b5cf6;
+  --code-accent: #c4b5fd;
+  --btn-primary-text: #060919;
+  --text-primary: #eef2ff;
+  --text-muted: #a5b0cf;
+  --glow: 0 0 16px 2px rgba(0, 229, 255, 0.45);
+  --glow-violet: 0 0 20px 2px rgba(139, 92, 246, 0.45);
+}
